@@ -1,4 +1,4 @@
-# Imager RB
+# imager-rb
 
 A small Ruby terminal UI for creating raw disk images from mounted or unmounted drives.
 
